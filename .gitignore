@@ -1,0 +1,15 @@
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# 主机侧测试
+build_host_test/
+build_host_test_cmake/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
